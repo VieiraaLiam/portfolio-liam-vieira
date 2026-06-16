@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Desenvolvimento Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Meu Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção de Início -->
+        <section id="inicio" class="hero">
+            <h1>Olá, sou <span class="destaque">Liam Vieira</span></h1>
+            <p>Estudante de Engenharia de Software pela IESB</p>
+            <button id="btn-mensagem" class="btn-primary">Clique para uma surpresa!</button>
+            <div id="mensagemSurpresa" class="mensagem-oculta"></div>
+        </section>
+
+       <!-- Seção Sobre -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <div class="sobre-conteudo">
+                <img src="minhafoto.jpeg" alt="Liam Vieira" class="foto-perfil">
+                <div class="sobre-texto">
+                    <p>Sou estudante de Engenharia de Software e estou aprendendo desenvolvimento Web. Este é o meu primeiro projeto usando HTML, CSS e JavaScript.</p>
+                    <p>Tenho interesse em desenvolver aplicações web modernas e eficientes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Projetos -->
+        <section id="projetos">
+            <h2>Meus Projetos</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Minha TH</h3>
+                    <p>Projeto para auxiliar na Transição Hormonal de pessoas trans, possuindo calendário, lembretes, marcações no Google Agenda e muito mais!</p>
+                    <button class="btn-card" onclick="mostrarDetalhe('minha-th')">Ver Detalhes</button>
+                </div>
+            </div>
+            <div id="detalheProjeto" class="detalhe-projeto"></div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato">
+            <h2>Fale comigo</h2>
+            <form id="formContato" class="form-contato">
+                <div class="form-group">
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                    <span class="erro" id="erroNome"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="erro" id="erroEmail"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                    <span class="erro" id="erroMensagem"></span>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar mensagem</button>
+                <button type="button" id="btnLimpar" class="btn-secondary">Limpar Formulário</button>
+            </form>
+            <div id="mensagemEnvio" class="mensagem-sucesso"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meu Portfólio - Desenvolvido para disciplina de Linguagem de Programação para Web</p>
+        <div class="contador">
+            <p>Contador de cliques nos botões: <span id="contadorCliques">0</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
